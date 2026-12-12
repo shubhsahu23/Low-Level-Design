@@ -83,5 +83,7 @@ int main() {
     // Cleanup
     delete myManualCar;
 
+    cout << "Manual Car deleted." << endl;
+
     return 0;
 }

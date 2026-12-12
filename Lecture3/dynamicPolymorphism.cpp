@@ -140,5 +140,7 @@ int main() {
     delete myManualCar;
     delete myElectricCar;
 
+    cout << "Cars deleted." << endl;
+
     return 0;
 }
